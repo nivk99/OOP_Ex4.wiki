@@ -16,5 +16,5 @@ return: 1 or -1
 
 ###  get_pos(self) -> GeoLocationInterface:
 
-### :return: The location of Pokemon
+:return: The location of Pokemon
  

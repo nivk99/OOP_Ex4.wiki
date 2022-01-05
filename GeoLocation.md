@@ -12,4 +12,5 @@
 ### def distance(self, g) -> float:
 
 param g: The second point for calculating the distance
+
 return: Distance between 2 vertices with 3 values

@@ -10,7 +10,9 @@
 ### def get_type(self) -> int:
 
 1 - = source> destination
+
 1 = Source <Destination
+
 return: 1 or -1
 
 

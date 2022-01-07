@@ -26,3 +26,5 @@ Game management will be conducted in the following steps:
 4. Continuous management of the agents until the game is over.
 
 The game will be managed by a server, with which you can communicate via the following API:
+
+![](https://github.com/nivk99/OOP_Ex4/blob/main/images/p.game.png)

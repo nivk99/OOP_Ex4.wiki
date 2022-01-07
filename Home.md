@@ -2,6 +2,8 @@ Welcome to the OOP_Ex4 wiki!
 
 # On the right side you can select for each class. And there you can see a full explanation for each of them.
 
+![](https://res.cloudinary.com/lmn/image/upload/c_limit,h_360,w_640/e_sharpen:100/f_auto,fl_lossy,q_auto/v1/gameskinnyc/a/6/0/a6078c-2fd9033b2be04c9b947d1aac6cdaef60-a2551.gif)
+
 
 ### Pokemon game
 

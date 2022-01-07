@@ -28,3 +28,5 @@ Game management will be conducted in the following steps:
 The game will be managed by a server, with which you can communicate via the following API:
 
 ![](https://github.com/nivk99/OOP_Ex4/blob/main/images/p.game.png)
+
+![](https://cdn.vox-cdn.com/thumbor/e4KRzS--UsuixA2G8TOCwJ-O024=/1400x1050/filters:format(png)/cdn.vox-cdn.com/uploads/chorus_asset/file/6839749/pokemon.0.png)
